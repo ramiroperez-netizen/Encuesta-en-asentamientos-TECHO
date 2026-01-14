@@ -1,0 +1,9 @@
+{
+  "name": "Sistema de encuestas - TECHO",
+  "description": "A field application for TECHO volunteers to survey communities, leveraging Google Maps Grounding to assess environmental risks and housing needs.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}
